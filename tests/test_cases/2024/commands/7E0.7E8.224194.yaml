@@ -10,5 +10,5 @@ test_cases:
     BRONCOSPORT_DTE: 409.6
   response: '7E8056241941000'
 - expected_values:
-    BRONCOSPORT_DTE: 436.6
-  response: 7E805624194110E
+    BRONCOSPORT_DTE: 515.1
+  response: 7E805624194141F
