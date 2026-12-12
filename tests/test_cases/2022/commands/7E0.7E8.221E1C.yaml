@@ -4,11 +4,11 @@ test_cases:
     BRONCOSPORT_TOT: 1.0625
   response: 7E805621E1C0011
 - expected_values:
+    BRONCOSPORT_TOT: 48.0625
+  response: 7E805621E1C0301
+- expected_values:
     BRONCOSPORT_TOT: 63.9375
   response: 7E805621E1C03FF
-- expected_values:
-    BRONCOSPORT_TOT: 80.0625
-  response: 7E805621E1C0501
 - expected_values:
     BRONCOSPORT_TOT: -2.1875
   response: 7E805621E1CFFDD
