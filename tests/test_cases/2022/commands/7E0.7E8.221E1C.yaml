@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221E1C
 test_cases:
 - expected_values:
-    BRONCOSPORT_TOT: 1.0625
-  response: 7E805621E1C0011
+    BRONCOSPORT_TOT: 0.9375
+  response: 7E805621E1C000F
 - expected_values:
     BRONCOSPORT_TOT: 48.0625
   response: 7E805621E1C0301
