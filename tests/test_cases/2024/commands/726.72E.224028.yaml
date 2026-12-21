@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     BRONCOSPORT_BATT_SOC: 74
   response: 72E046240284A
+- expected_values:
+    BRONCOSPORT_BATT_SOC: 75
+  response: 72E046240284B
