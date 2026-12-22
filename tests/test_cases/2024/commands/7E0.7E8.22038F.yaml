@@ -10,5 +10,5 @@ test_cases:
     BRONCOSPORT_ECT: 67.98438
   response: 7E80562038F10FF
 - expected_values:
-    BRONCOSPORT_ECT: 100.01562
-  response: 7E80562038F1901
+    BRONCOSPORT_ECT: 100
+  response: 7E80562038F1900
