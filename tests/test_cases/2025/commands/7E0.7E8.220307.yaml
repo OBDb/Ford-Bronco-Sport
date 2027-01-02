@@ -4,8 +4,8 @@ test_cases:
     BRONCOSPORT_LPFP_DUTY: 22.79663
   response: '7E8 05 62 03 07 1D 2E '
 - expected_values:
-    BRONCOSPORT_LPFP_DUTY: 18.85376
-  response: '7E8056203071822'
+    BRONCOSPORT_LPFP_DUTY: 18.6554
+  response: 7E80562030717E1
 - expected_values:
     BRONCOSPORT_LPFP_DUTY: 21.08459
   response: 7E8056203071AFD
