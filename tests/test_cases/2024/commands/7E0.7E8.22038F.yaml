@@ -1,14 +1,14 @@
 command_id: 7E0.7E8.22038F
 test_cases:
 - expected_values:
-    BRONCOSPORT_ECT: 26.625
-  response: 7E80562038F06A8
+    BRONCOSPORT_ECT: 25.9375
+  response: 7E80562038F067C
+- expected_values:
+    BRONCOSPORT_ECT: 55.98438
+  response: 7E80562038F0DFF
 - expected_values:
     BRONCOSPORT_ECT: 60
   response: 7E80562038F0F00
-- expected_values:
-    BRONCOSPORT_ECT: 67.98438
-  response: 7E80562038F10FF
 - expected_values:
     BRONCOSPORT_ECT: 100
   response: 7E80562038F1900
